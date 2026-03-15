@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.98 0.005 90;
+    --foreground: 0.15 0.02 260;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 260;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 260;
+    --primary: 0.62 0.22 25;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.93 0.03 90;
+    --secondary-foreground: 0.15 0.02 260;
+    --muted: 0.93 0.01 260;
+    --muted-foreground: 0.55 0.02 260;
+    --accent: 0.75 0.18 50;
+    --accent-foreground: 0.15 0.02 260;
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 1 0 0;
+    --border: 0.88 0.02 260;
+    --input: 0.88 0.02 260;
+    --ring: 0.62 0.22 25;
+    --radius: 0.75rem;
+    --chart-1: 0.62 0.22 25;
+    --chart-2: 0.75 0.18 50;
+    --chart-3: 0.55 0.15 200;
+    --chart-4: 0.72 0.18 140;
+    --chart-5: 0.65 0.2 300;
+    --sidebar: 0.98 0.005 90;
+    --sidebar-foreground: 0.15 0.02 260;
+    --sidebar-primary: 0.62 0.22 25;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.93 0.03 90;
+    --sidebar-accent-foreground: 0.15 0.02 260;
+    --sidebar-border: 0.88 0.02 260;
+    --sidebar-ring: 0.62 0.22 25;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
